@@ -1,0 +1,124 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "nome": "Administrador",
+      "login": "11111111111",
+      "role": "admin",
+      "employeeId": null,
+      "password": "admin123"
+    }
+  ],
+  "employees": [
+    {
+      "nome": "João Pedro",
+      "identificador": "54959574828",
+      "email": "joaotrindade.work@gmail.com",
+      "telefone": "(14) 9990-29146",
+      "cargo": "Operador",
+      "departmentId": "operacoes",
+      "obraId": "2",
+      "scheduleId": "comercial",
+      "admissao": "2026-12-01",
+      "status": "ativo",
+      "password": "1234",
+      "criadoEm": "2026-12-01T03:24:13.880Z",
+      "id": "njbAliney9Q"
+    }
+  ],
+  "departments": [
+    {
+      "id": "operacoes",
+      "nome": "Operações"
+    },
+    {
+      "id": "administrativo",
+      "nome": "Administrativo"
+    },
+    {
+      "id": "engenharia",
+      "nome": "Engenharia"
+    }
+  ],
+  "schedules": [
+    {
+      "id": "comercial",
+      "nome": "Comercial · 08h às 17h",
+      "inicio": "08:00",
+      "fim": "17:00",
+      "intervaloMinutos": 60
+    },
+    {
+      "id": "noturno",
+      "nome": "Noturno · 22h às 07h",
+      "inicio": "22:00",
+      "fim": "07:00",
+      "intervaloMinutos": 60
+    }
+  ],
+  "obras": [
+    {
+      "id": "1",
+      "nome": "Obra Sul",
+      "endereco": "Rua A, 100"
+    },
+    {
+      "id": "2",
+      "nome": "Obra Oeste",
+      "endereco": "Rua B, 200"
+    },
+    {
+      "id": "3",
+      "nome": "Obra Norte",
+      "endereco": "Rua A, 100"
+    },
+    {
+      "id": "4",
+      "nome": "Obra Centro",
+      "endereco": "Rua B, 200"
+    }
+  ],
+  "timeRecords": [
+    {
+      "employeeId": "njbAliney9Q",
+      "entrada": "2026-12-01T03:24:38.367Z",
+      "saida": "2026-12-01T03:25:35.895Z",
+      "intervalos": [],
+      "jornada": {
+        "id": "comercial",
+        "nome": "Comercial · 08h às 17h",
+        "inicio": "08:00",
+        "fim": "17:00",
+        "intervaloMinutos": 60
+      },
+      "obraId": "2",
+      "id": "PZbRy0k0mJM"
+    },
+    {
+      "employeeId": "njbAliney9Q",
+      "entrada": "2026-12-04T02:51:20.980Z",
+      "saida": "2026-12-04T02:55:15.850Z",
+      "intervalos": [],
+      "jornada": {
+        "id": "comercial",
+        "nome": "Comercial · 08h às 17h",
+        "inicio": "08:00",
+        "fim": "17:00",
+        "intervaloMinutos": 60
+      },
+      "obraId": "2",
+      "id": "L7fulkjkUQs"
+    }
+  ],
+  "localizacoes": [
+    {
+      "funcionarioId": "njbAliney9Q",
+      "compartilhando": true,
+      "latitude": -22.1838,
+      "longitude": -49.967,
+      "atualizadoEm": "2026-12-02T00:39:50.016Z",
+      "id": "gTTw6ZXCHFM"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
